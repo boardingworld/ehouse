@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>云宅 E-house｜房屋数字档案</title>
+  <meta name="description" content="云宅 E-house 给每套房建一份数字档案：到期会提醒、房子的事能直接问 AI、每套房一份专属状态报告；记录交给 AI 帮填，繁琐流程变简单。附小程序界面示意与业主视角操作演示。现阶段为邀请制，公测免费。">
+  <meta name="keywords" content="房屋数字档案,一房一档,多房源管理,房屋交接记录,报修进度,房屋保养提醒,房屋状态报告,E-知屋,AI 问档,AI 档案问答">
+  <link rel="canonical" href="./index.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="云宅 E-house">
+  <meta property="og:title" content="云宅 E-house｜房屋数字档案">
+  <meta property="og:description" content="云宅 E-house 给每套房建一份数字档案：到期会提醒、房子的事能直接问 AI、每套房一份专属状态报告；记录交给 AI 帮填，繁琐流程变简单。附小程序界面示意与业主视角操作演示。现阶段为邀请制，公测免费。">
+  <meta property="og:image" content="https://boardingworld.github.io/ehouse/assets/flat-interior.jpg">
+  <meta name="theme-color" content="#9dadc6">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "云宅 E-house", "alternateName": "云宅 E-house 房屋数字档案", "description": "房屋数字档案小程序：一房一档，到期会提醒、房子的事能直接问 AI、每套房一份专属状态报告；记录交给 AI 帮填，繁琐流程简化。", "url": "https://boardingworld.github.io/ehouse/", "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "url": "https://boardingworld.github.io/ehouse/contact.html#lead", "availableLanguage": "zh-CN"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://boardingworld.github.io/ehouse/index.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "和用 Excel、备忘录管房子有什么不同？", "acceptedAnswer": {"@type": "Answer", "text": "档案按空间、系统、设备结构化存放；交接、报修、保养逐条留痕，状态由记录推算，缺的写「未记录」。原文可检索，答案给出处。"}}, {"@type": "Question", "name": "房屋归属人需要另外下载 App 吗？", "acceptedAnswer": {"@type": "Answer", "text": "不需要。房主通过小程序登录，用绑定码绑定自己的那套房。一码一用、7 天有效；只能看到自己名下的房源。"}}, {"@type": "Question", "name": "E-知屋 是什么？会编造答案吗？", "acceptedAnswer": {"@type": "Answer", "text": "E-知屋 是云宅 E-house 内置的 AI 问档：用大白话问自己这套房的档案，答案优先从本户结构化字段取，或在这套房挂的说明书原文里检索，并给出文件名与页码；查不到会明确回答「档案里没有」。它帮忙整理信息和查档，不会替代人工，信息仍由人核对后保存。"}}, {"@type": "Question", "name": "能替我自动派单、验收维修吗？", "acceptedAnswer": {"@type": "Answer", "text": "不能。产品记录报修从上报到处理的进度，保养到期会提醒；现场核对、派人与验收仍由管理方完成。（后期视实际需求迭代）"}}, {"@type": "Question", "name": "首版能做租赁管理和财务吗？", "acceptedAnswer": {"@type": "Answer", "text": "首版聚焦房源资料、事项记录、服务跟进与保养提醒，不含租赁管理。房主端目前展示房屋状态、档案、AI问档；经营情况、财务数据的展示仍在规划中，暂未上线。"}}, {"@type": "Question", "name": "房屋资料和照片安全吗？", "acceptedAnswer": {"@type": "Answer", "text": "按户隔离，房主只看名下房源；云模式由云函数访问数据库、对象存储设为私有，文件通过临时链接取得。数据安全依托支付宝、微信等平台环境。"}}, {"@type": "Question", "name": "基础功能要收费吗？", "acceptedAnswer": {"@type": "Answer", "text": "基础功能在公测期间免费。PRO+ 会员方案正在准备中，当前只显示「即将推出」，未开放购买入口，也不支持真实扣款。"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "云宅 E-house 房屋数字档案", "applicationCategory": "BusinessApplication", "operatingSystem": "支付宝小程序", "description": "一房一档，把空间、设备、保养、维修、说明书与总闸位置存成结构化档案；交接记录、报修跟进、到期提醒，并内置 E-知屋 · AI 问档（只从本户档案与说明书原文取答案的 AI 问答）。经营方建档维护，房屋归属人查看自己房源的状态与档案。", "url": "https://boardingworld.github.io/ehouse/index.html", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY", "description": "基础功能公测期间免费；PRO+ 尚未开放购买"}}</script>
+</head>
+<body>
+<div class="site">
+    <section class="hero" id="top">
+    <header class="topbar topbar--inner">
+      <a class="brand" href="index.html"><span class="brand-mark"><img class="brand-logo" src="assets/logo.svg" width="26" height="26" alt="云宅 E-house 房屋数字档案 logo"></span><span class="brand-text">云宅 E-house<span class="brand-dot">·</span><em>房屋数字档案</em></span></a>
+      <nav class="nav-pills" aria-label="主导航"><a class="pill" href="products.html">产品介绍</a><a class="pill" href="case.html">案例演示&amp;常见问题</a><a class="pill" href="contact.html">关于我们</a></nav>
+      <a class="pill pill--cta" href="contact.html#lead">预约申请</a>
+      <button class="menu-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+    <nav class="mobile-menu" id="mobile-menu" aria-label="移动端导航" hidden>
+      <a href="index.html">首页</a>
+      <a href="products.html">产品介绍</a><a href="case.html">案例演示&amp;常见问题</a><a href="contact.html">关于我们</a>
+      <a class="mobile-menu__cta" href="contact.html#lead">预约申请</a>
+    </nav>
+
+      <div class="meta-row" aria-hidden="true">
+        <span class="meta-item meta-item--first">记录提醒</span>
+        <span class="meta-item">轻量程序</span>
+        <span class="meta-item">AI模型内置</span>
+      </div>
+      <div class="wordmark-wrap"><h1 class="wordmark">E-HOUSE</h1></div>
+      <div class="hero-media">
+        <img class="hero-img" src="assets/flat-interior.jpg" width="1536" height="950"
+             alt="宽幅横厅的大平层室内，落地窗与低矮沙发构成明亮的开阔空间">
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-overlay">
+          <h2 class="hero-headline hero-headline--qa">
+            <span class="hl-line">你的房屋有说明书吗？</span>
+            <span class="hl-line">你的房屋有状态报告吗？</span>
+            <span class="hl-line">你的房屋有自己的AI模型吗？</span>
+          </h2>
+          <div class="hero-actions">
+            <a class="model-btn" href="contact.html#lead">免费体验申请</a>
+          </div>
+          <div class="spec-table" aria-label="三件具体的事"><div class="spec-row"><span class="spec-num">01</span><span class="spec-label"><span class="lbl-d">管理效率高</span><span class="lbl-m">管理效率高</span></span><span class="spec-desc">优化流程、多房源高效管理</span></div><div class="spec-row"><span class="spec-num">02</span><span class="spec-label"><span class="lbl-d">房态可视化</span><span class="lbl-m">房态可视化</span></span><span class="spec-desc">哪些事快到期、什么时候该保养，打开就能看见</span></div><div class="spec-row"><span class="spec-num">03</span><span class="spec-label"><span class="lbl-d">房屋专属报告</span><span class="lbl-m">房屋专属报告</span></span><span class="spec-desc">一套房一份专属状态报告</span></div></div>
+        </div>
+      </div>
+    </section>
+    <section class="about" id="about">
+      <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true">&#9642;</span> 关于 云宅 E-house</p>
+      <h2 class="statement">给每套房一份数字档案<br><span class="st-light">知道房态、知道如何使用、知道有问题找谁、有事提醒</span></h2>
+      <hr class="rule">
+      <div class="about-card">
+        <img class="about-img" src="assets/apartment-interior.jpg" width="1536" height="950"
+             alt="紧凑精致的公寓室内，浅色沙发、圆茶几与高窗">
+        <div class="about-text">
+          <p class="about-copy">面向多房源运营与管理场景；开发商、个体经营、物业管理等客户。</p>
+          <p class="about-copy">从图纸、说明书、事件记录到预防性保养，通过结构化 AI 整理，全部整合做到提醒与记忆、知道房屋信息的专属 AI、房屋状态的自动化报告，收进同一份房屋数字档案。</p>
+        </div>
+      </div>
+      <div class="tag-row" aria-label="交接、专属 AI、房态报告"><span>交接有据</span><span>专属 AI</span><span>房态报告</span></div>
+      <hr class="rule rule--bottom">
+    </section>
+    <section class="roots" id="how">
+      <div class="roots-head">
+        <h2 class="roots-title" id="roots-title">
+          <span class="roots-title-d">关于房子<br>都有据可查</span>
+          <span class="roots-title-m">关于房子<br>都有<br>据可查</span>
+        </h2>
+        <p class="eyebrow eyebrow--right"><span class="eyebrow-dot" aria-hidden="true">&#9642;</span> 四项产品基座，点开看说明</p>
+      </div>
+      <div class="roots-media">
+        <img class="roots-img" src="assets/villa-interior.jpg" width="1536" height="950"
+             alt="挑高别墅室内，悬浮楼梯与整面落地窗，室外可见水面">
+        <div class="hotspots" role="group" aria-label="核心能力"><button class="hotspot is-open" type="button" style="--x:38%; --y:29%" data-order="1" aria-expanded="true">
+              <span class="hs-head"><span class="hs-icon" aria-hidden="true"></span><span class="hs-title">一房一档</span></span>
+              <span class="hs-desc">图纸、空间、设备、说明书、照片、过往事件都归档。</span>
+            </button><button class="hotspot" type="button" style="--x:78%; --y:24%" data-order="2" aria-expanded="false">
+              <span class="hs-head"><span class="hs-icon" aria-hidden="true"></span><span class="hs-title">E-知屋AI</span></span>
+              <span class="hs-desc">说明书说怎么修？上次谁修的？阀门在哪？哪台设备快保养了？直接问它。</span>
+            </button><button class="hotspot" type="button" style="--x:12%; --y:72%" data-order="3" aria-expanded="false">
+              <span class="hs-head"><span class="hs-icon" aria-hidden="true"></span><span class="hs-title">到期提醒</span></span>
+              <span class="hs-desc">同一事件房主和管理人双向提醒。</span>
+            </button><button class="hotspot" type="button" style="--x:60%; --y:67%" data-order="4" aria-expanded="false">
+              <span class="hs-head"><span class="hs-icon" aria-hidden="true"></span><span class="hs-title">状态报告</span></span>
+              <span class="hs-desc">每套房一份，按它自己的信息生成，随时能拿出来。</span>
+            </button></div>
+      </div>
+    </section>
+    <section class="cta-band">
+      <h2>产品设计来源于我们的从业经验</h2>
+      <p>地产运营管理经验20年，管家服务经验10年；通过管理流程、数字化运营实战经验设计了产品结构；通过对房屋全生命周期分析设计了产品交互。</p>
+      <div class="cta-actions"><a class="btn-capsule" href="products.html">产品介绍 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn-capsule btn-capsule--ghost" href="case.html#demo">案例演示 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </section>
+    <section class="trust-strip" aria-label="信任信息"><div class="trust-grid"><div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="4" rx="1"/><path d="M5 8v11h14V8"/><path d="M10 12h4"/></svg><div><strong>一房一档</strong><span>空间、设备、记录、资料结构化归档</span></div></div><div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3 7.5 7.5 9 4.5-1.5 7.5-4.5 7.5-9V6L12 3Z"/><path d="m9 12 2 2 4-4"/></svg><div><strong>按户隔离</strong><span>房主只看名下房源，文件私有访问</span></div></div><div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div><strong>事实驱动</strong><span>状态由记录推算，缺失写「未记录」</span></div></div><div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 1.7 4.6L18.5 9l-4.8 1.4L12 15l-1.7-4.6L5.5 9l4.8-1.4L12 3Z"/><path d="m18.5 15 .7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7.7-1.8Z"/></svg><div><strong>AI模型内置</strong><span>模型检索，模型识别，简化工作流。</span></div></div></div></section>
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <div class="f-brand">云宅 E-house</div>
+          <p>它不只是把文件搬到线上。它每记一条，每发生一件事，档案就厚一分；随着档案日渐充实，房子开始能自己回答问题。</p>
+          <p>支付宝小程序 · 基础功能公测期间免费</p>
+        </div>
+        <div>
+          <h4>去往其他页面</h4>
+          <a href="index.html">首页</a>
+          <a href="products.html">产品介绍</a>
+          <a href="case.html#demo">案例演示</a>
+          <a href="case.html#faq">常见问题</a>
+          <a href="contact.html#lead">申请体验</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2027</span> 云宅 E-house</span>
+        <span>本站为上线前演示版，运营主体与 ICP 备案号待补充。<a href="privacy.html">隐私政策</a></span>
+      </div>
+    </footer>
+    <div class="lightbox" id="video-lightbox" role="dialog" aria-modal="true" aria-label="业主视角看房演示" hidden>
+      <div class="lightbox__backdrop" data-close-lightbox></div>
+      <div class="lightbox__panel lightbox__panel--video">
+        <button class="lightbox__close" type="button" data-close-lightbox aria-label="关闭演示"><span aria-hidden="true"></span></button>
+        <video id="demo-video" controls playsinline preload="none" poster="assets/demo-owner-tour-poster.jpg" aria-label="业主视角看房演示，约 2 分钟">
+          <source src="assets/demo-owner-tour.mp4" type="video/mp4">
+          你的浏览器不支持播放该视频。
+        </video>
+        <p class="lightbox__caption">业主视角 · 实际操作演示 · 约 2 分钟（演示数据）</p>
+      </div>
+    </div>
+    <div class="lightbox" id="image-lightbox" role="dialog" aria-modal="true" aria-label="界面示意图放大" hidden>
+      <div class="lightbox__backdrop" data-close-lightbox></div>
+      <div class="lightbox__panel lightbox__panel--image">
+        <button class="lightbox__close" type="button" data-close-lightbox aria-label="关闭图片"><span aria-hidden="true"></span></button>
+        <img id="lightbox-image" alt="界面示意图放大">
+        <p class="lightbox__caption">界面示意 · 演示数据</p>
+      </div>
+    </div>
+    <div class="lightbox" id="report-lightbox" role="dialog" aria-modal="true" aria-label="房屋状态报告前三页" hidden>
+      <div class="lightbox__backdrop" data-close-lightbox></div>
+      <div class="lightbox__panel lightbox__panel--report">
+        <button class="lightbox__close" type="button" data-close-lightbox aria-label="关闭报告"><span aria-hidden="true"></span></button>
+        <div class="report-viewer">
+          <img id="report-image" alt="房屋状态报告页面">
+          <button class="report-nav report-nav--prev" type="button" data-report-prev aria-label="上一页"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg></button>
+          <button class="report-nav report-nav--next" type="button" data-report-next aria-label="下一页"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+        </div>
+        <p class="lightbox__caption"><span id="report-count">1 / 3</span> · 房屋状态报告样稿（演示数据）</p>
+        <p class="lightbox__caption lightbox__caption--hint">左右滑动或按方向键翻页</p>
+      </div>
+    </div>
+</div>
+</body>
+</html>

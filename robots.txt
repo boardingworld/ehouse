@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# 主流 AI 爬虫显式放行（GEO）
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Bytespider
+Allow: /
+User-agent: Baiduspider
+Allow: /
+
+Sitemap: https://boardingworld.github.io/ehouse/sitemap.xml
