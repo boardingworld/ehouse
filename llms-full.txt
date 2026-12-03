@@ -7,11 +7,11 @@
 当前边界：首版不含租赁管理，房主端展示房屋状态、档案与到期提醒，经营情况与财务数据仍在规划中、未上线；数据安全依托支付宝、微信等平台环境，按户隔离，房主只看名下房源。PRO+ 未开放购买。官网不收集访客信息，联系与预约统一在「关于我们」页扫微信二维码。
 
 ## 页面
-- [首页](https://boardingworld.github.io/ehouse/index.html): 云宅 E-house 给每套房建一份数字档案：到期会提醒、房子的事能直接问 AI、每套房一份专属状态报告；记录交给 AI 帮填，繁琐流程变简单。附小程序界面示意与业主视角操作演示。现阶段为邀请制，公测免费。
-- [产品介绍](https://boardingworld.github.io/ehouse/products.html): 三块能力：AI 辅助建档（房屋信息数字化）、记忆与提醒与 AI 问档、房态报告（每套房一份自动生成）。附小程序界面示意与报告样稿。
-- [案例与问答](https://boardingworld.github.io/ehouse/case.html): 看一套已建好的演示房源档案：14 个空间、18 个设备条目、37 份资料、1160 段说明书可检索文字；再把常被问到的问题一次说清楚。
-- [关于我们](https://boardingworld.github.io/ehouse/contact.html): 云宅 E-house · 地产数字科技服务：数字化运营与管理，用服务为存量市场提供价值。告诉我们你的场景，扫码加微信预约体验。
-- [隐私政策](https://boardingworld.github.io/ehouse/privacy.html): 云宅 E-house 隐私说明：本站不收集访客信息，联系与预约统一通过「关于我们」页的微信二维码。
+- [首页](https://www.yunzhai-ehouse.cn/index.html): 云宅 E-house 给每套房建一份数字档案：到期会提醒、房子的事能直接问 AI、每套房一份专属状态报告；记录交给 AI 帮填，繁琐流程变简单。附小程序界面示意与业主视角操作演示。现阶段为邀请制，公测免费。
+- [产品介绍](https://www.yunzhai-ehouse.cn/products.html): 三块能力：AI 辅助建档（房屋信息数字化）、记忆与提醒与 AI 问档、房态报告（每套房一份自动生成）。附小程序界面示意与报告样稿。
+- [案例与问答](https://www.yunzhai-ehouse.cn/case.html): 看一套已建好的演示房源档案：14 个空间、18 个设备条目、37 份资料、1160 段说明书可检索文字；再把常被问到的问题一次说清楚。
+- [关于我们](https://www.yunzhai-ehouse.cn/contact.html): 云宅 E-house · 地产数字科技服务：数字化运营与管理，用服务为存量市场提供价值。告诉我们你的场景，扫码加微信预约体验。
+- [隐私政策](https://www.yunzhai-ehouse.cn/privacy.html): 云宅 E-house 隐私说明：本站不收集访客信息，联系与预约统一通过「关于我们」页的微信二维码。
 
 ## 联系方式
 - 官网不设表单、不收集信息：联系与预约统一在「关于我们」页扫微信二维码添加，添加时请备注你的房源情况。

@@ -15,4 +15,4 @@ Allow: /
 User-agent: Baiduspider
 Allow: /
 
-Sitemap: https://boardingworld.github.io/ehouse/sitemap.xml
+Sitemap: https://www.yunzhai-ehouse.cn/sitemap.xml
